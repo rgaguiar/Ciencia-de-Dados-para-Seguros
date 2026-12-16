@@ -4,7 +4,7 @@
 > **Fase:** 1 — Fundamentos  
 > **Módulo:** 00 — Nivelamento: Python e Estatística para Seguros | **Item:** 01 de 06  
 > **Nível:** Iniciante — sem pré-requisitos  
-> **Ferramentas:** Python 3.10+, pandas 2.x, numpy 1.26+, matplotlib 3.x, seaborn 0.13+
+> **Ferramentas:** Python 3.10+, pandas 2.x ou superior, numpy 1.26+, matplotlib 3.x, seaborn 0.13+
 
 ---
 

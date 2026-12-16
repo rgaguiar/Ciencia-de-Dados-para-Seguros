@@ -6,7 +6,7 @@
 > **Nível:** Iniciante-Intermediário  
 > **Pré-requisito:** Módulo 00 — Python para Análise  
 > **Ferramentas:** Python 3.10+, pandas, numpy, matplotlib, seaborn  
-> **Dataset:** `dados/raw/carteira_sintetica.csv`
+> **Dataset:** `dados/raw/carteira_sintetica.csv` — sintético, gerado pelo código da Seção 1 (não é versionado no repositório)
 
 ---
 

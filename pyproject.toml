@@ -1,12 +1,14 @@
 [project]
 name = "ciencia-de-dados-para-seguros"
 version = "0.1.0"
-description = "Add your description here"
+description = "Curso em construção de ciência de dados e Machine Learning aplicados a seguros, da estatística ao MLOps"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "ipykernel>=7.2.0",
     "matplotlib>=3.10.9",
+    "numpy>=1.26",
     "pandas>=3.0.2",
+    "scipy>=1.11",
     "seaborn>=0.13.2",
 ]

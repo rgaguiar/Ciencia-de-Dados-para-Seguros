@@ -1,29 +1,32 @@
 # Ciência de Dados e Machine Learning para Seguros
 
-Curso aberto em 6 fases, da estatística à produção (MLOps), com exemplos aplicados ao mercado de seguros: precificação, risco, sinistros e uso de IA generativa.
+Curso **em construção**, da estatística à produção (MLOps), com exemplos aplicados ao mercado de seguros: precificação, risco, sinistros e uso de IA generativa. O material é em português e usa **dados sintéticos** gerados no próprio código.
 
-**Autor:** Rafael Aguiar · [LinkedIn](https://www.linkedin.com/in/rafael-g-aguiar-1b513ab6)
+**Autor:** Rafael Aguiar · [LinkedIn](https://www.linkedin.com/in/rgaguiar/) · [Portfólio](https://rgaguiar.github.io)
 
-## Fases
+## Status
 
-| Fase | Tema | Pasta |
+Fase 1 em andamento: **3 de 19 módulos** com conteúdo publicado. A grade completa está em [`grade_ciencia_dados_seguros.pdf`](grade_ciencia_dados_seguros.pdf).
+
+| Fase | Módulo | Situação |
 |---|---|---|
-| 1 | Fundamentos | [`modulos/fase_01_fundamentos`](modulos/fase_01_fundamentos) |
-| 2 | Modelagem estatística | [`modulos/fase_02_modelagem_estatistica`](modulos/fase_02_modelagem_estatistica) |
-| 3 | Machine Learning | [`modulos/fase_03_machine_learning`](modulos/fase_03_machine_learning) |
-| 4 | Tópicos avançados | [`modulos/fase_04_topicos_avancados`](modulos/fase_04_topicos_avancados) |
-| 5 | IA generativa | [`modulos/fase_05_ia_generativa`](modulos/fase_05_ia_generativa) |
-| 6 | Produção e MLOps | [`modulos/fase_06_producao_mlops`](modulos/fase_06_producao_mlops) |
+| 1 · Fundamentos | 00 · Nivelamento: [Python para análise](modulos/fase_01_fundamentos/modulo_00_nivelamento/modulo_00_01_python_para_analise.md) e [estatística descritiva](modulos/fase_01_fundamentos/modulo_00_nivelamento/modulo_00_02_estatistica_descritiva.md) | ✅ itens 01 e 02 publicados |
+| 1 · Fundamentos | 01 · [Análise exploratória (EDA)](modulos/fase_01_fundamentos/modulo_01_eda/modulo_01_eda.md) | ✅ publicado |
+| 2 · Modelagem estatística | 02 GLM · 03 Contagem · 04 Sobrevivência · 05 Bayesiana | ⏳ planejado |
+| 3 · Machine Learning | 06 Fundamentos · 07 Ensemble · 08 Frequência e severidade · 09 Fraude | ⏳ planejado |
+| 4 · Tópicos avançados | 10 Causal · 11 Precificação · 12 Recomendação · 13 Geoespacial · 14 Deep learning | ⏳ planejado |
+| 5 · IA generativa | 15 NLP · 16 LLMs | ⏳ planejado |
+| 6 · Produção e MLOps | 17 Explicabilidade · 18 MLOps | ⏳ planejado |
 
-A grade completa está em [`grade_ciencia_dados_seguros.pdf`](grade_ciencia_dados_seguros.pdf).
+Notebooks práticos: [`notebooks/fase01-00-01`](notebooks/fase01-00-01). Os demais serão adicionados conforme cada módulo for publicado.
 
 ## Estrutura do repositório
 
 ```
-modulos/     # material de cada fase
-notebooks/   # notebooks práticos (fase 1 disponível; demais em construção)
-src/         # código reutilizável
-dados/       # dados brutos (raw) e tratados (processed)
+modulos/     # texto de cada módulo, organizado por fase
+notebooks/   # notebooks práticos
+src/         # código reutilizável (a definir)
+dados/       # gerado localmente: os dados são sintéticos e não são versionados
 ```
 
 ## Como usar
@@ -35,3 +38,7 @@ uv sync
 ```
 
 Depois abra os notebooks em `notebooks/` com Jupyter ou VS Code.
+
+## Licença
+
+Ainda não definida.
